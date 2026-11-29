@@ -68,7 +68,7 @@ async def test_move_slowly(hass, entry):
     shade = coordinator.shade
 
     await service(hass, "soma_shades", "move_slowly", COVER, position=0)  # close at the default slow speed
-    assert shade.commands[-2:] == ["motor speed 10", "position 100"]
+    assert shade.commands[-2:] == ["motor speed 20", "position 100"]
     assert hass.states.get(COVER).state == "closing"
 
     shade.arrive()

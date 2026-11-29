@@ -8,5 +8,5 @@ CONF_TILT = "tilt"
 
 SERVICE_MOVE_SLOWLY = "move_slowly"
 ATTR_SPEED = "speed"
-DEFAULT_SLOW_SPEED = 10
+DEFAULT_SLOW_SPEED = 20  # the motor of a Smart Shades 2 stalls at 10%
 SLOW_MOVE_TIMEOUT = 3600  # seconds, set the motor speed back at the latest after this time, a slow move is long

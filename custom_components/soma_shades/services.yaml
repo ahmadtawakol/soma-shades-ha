@@ -12,7 +12,7 @@ move_slowly:
           max: 100
           unit_of_measurement: "%"
     speed:
-      default: 10
+      default: 20
       selector:
         number:
           min: 1
